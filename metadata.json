@@ -1,0 +1,6 @@
+{
+  "name": "Oliver Sutton — Bespoke Ring Configurator",
+  "description": "Oliver Sutton Fine Jewellery bespoke 18k gold ring configurator and live AR finger try-on studio.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
